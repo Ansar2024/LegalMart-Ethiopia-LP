@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="LegalMart Ethiopia LLP – AI-powered legal platform with Case Management, Tele-Law, Virtual Courts, and Document Automation for Ethiopian Law Firms & Departments."/>
+  <title>LegalMart Ethiopia LLP | AI-Powered Legal Tech Platform</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #1a3a6e;
+      --secondary: #00a896;
+      --accent: #ff6b35;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --gray: #6c757d;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--dark);
+      background-color: var(--light);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo i {
+      margin-right: 10px;
+      color: var(--secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--secondary);
+    }
+
+    .cta-button {
+      background-color: var(--secondary);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .cta-button:hover {
+      background-color: #008f7a;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 100px 0;
+      background: linear-gradient(135deg, var(--primary) 0%, #2c5282 100%);
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 800px;
+      margin: 0 auto 40px;
+      opacity: 0.9;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: white;
+      padding: 14px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: #e05a2a;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      padding: 14px 30px;
+      border: 2px solid white;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    /* Features Section */
+    .features {
+      padding: 100px 0;
+      background-color: white;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: var(--primary);
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--gray);
+      max-width: 700px;
+      margin: 0 auto 60px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    .feature-card {
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon {
+      font-size: 2.5rem;
+      color: var(--secondary);
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: var(--primary);
+    }
+
+    /* Case Management App Section */
+    .case-app {
+      padding: 100px 0;
+      background-color: #f1f5f9;
+    }
+
+    .app-content {
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      margin-top: 40px;
+    }
+
+    .app-image {
+      flex: 1;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .app-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .app-text {
+      flex: 1;
+    }
+
+    .app-text h3 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .app-text ul {
+      list-style: none;
+      margin: 20px 0;
+    }
+
+    .app-text ul li {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .app-text ul li::before {
+      content: "✓";
+      color: var(--secondary);
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    /* AI & Innovation Section */
+    .ai-section {
+      padding: 100px 0;
+      background: linear-gradient(135deg, #e6f7ff 0%, #d4f0e8 100%);
+    }
+
+    .ai-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .ai-card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .ai-card i {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 15px;
+    }
+
+    .ai-card h4 {
+      font-size: 1.3rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      padding: 100px 0;
+      background-color: white;
+      text-align: center;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .testimonial {
+      background: var(--light);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .quote {
+      font-style: italic;
+      color: var(--gray);
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+
+    .client {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .role {
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    /* CTA Section */
+    .cta-section {
+      padding: 100px 0;
+      background: var(--primary);
+      color: white;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+    }
+
+    .cta-section p {
+      max-width: 700px;
+      margin: 0 auto 40px;
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--dark);
+      color: white;
+      padding: 60px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .footer-column h4 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      color: var(--secondary);
+    }
+
+    .footer-column ul {
+      list-style: none;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-column a {
+      color: #ddd;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-column a:hover {
+      color: var(--secondary);
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 1.3rem;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid #444;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+      }
+
+      .app-content {
+        flex-direction: column;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">
+          <i class="fas fa-balance-scale"></i> LegalMart Ethiopia
+        </a>
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#case-app">Case App</a></li>
+          <li><a href="#ai">AI Tools</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#" class="cta-button">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Transforming Ethiopian Law with AI & Innovation</h1>
+      <p>LegalMart Ethiopia LLP delivers a next-gen legal platform with AI-powered document generation, virtual courts, Tele-Law services, and full case lifecycle management — all in one secure system.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Start Free Trial</a>
+        <a href="#features" class="btn-secondary">Explore Features</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2 class="section-title">Powerful Legal Technology Suite</h2>
+      <p class="section-subtitle">From case management to AI-driven legal audits, LegalMart empowers Ethiopian law firms, legal departments, and solo practitioners.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-gavel"></i>
+          </div>
+          <h3>Case Management System</h3>
+          <p>Create, track, and manage cases with full timelines, document uploads, status tracking, and automated alerts.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <h3>Tele-Law Services</h3>
+          <p>Conduct remote consultations, client meetings, and legal advice sessions via secure video conferencing.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-file-contract"></i>
+          </div>
+          <h3>Contract Management</h3>
+          <p>Draft, store, track, and e-sign contracts with version control and expiration alerts.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-laptop-house"></i>
+          </div>
+          <h3>Virtual Court Integration</h3>
+          <p>Access virtual courtrooms, file documents, and receive real-time updates from the judiciary ecosystem.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-robot"></i>
+          </div>
+          <h3>AI Document Generation</h3>
+          <p>Generate pleadings, contracts, and legal letters in seconds using AI trained on Ethiopian law.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>Legal Health Audits</h3>
+          <p>Automated compliance checks and risk assessments for businesses and individuals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Management App Section -->
+  <section id="case-app" class="case-app">
+    <div class="container">
+      <h2 class="section-title">Legal Department Case Management App</h2>
+      <p class="section-subtitle">Built for Ethiopian legal teams — secure, scalable, and fully compliant.</p>
+
+      <div class="app-content">
+        <div class="app-image">
+          <img src="https://images.unsplash.com/photo-1589829545856-d1a66355f0c2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Case Management Dashboard">
+        </div>
+        <div class="app-text">
+          <h3>High-Level Features</h3>
+          <ul>
+            <li>User Authentication with 2FA & Role-Based Access</li>
+            <li>Full Case Lifecycle Management with Timeline Tracking</li>
+            <li>Secure Document Uploads & Version Control</li>
+            <li>Calendar Sync & Automated Court Date Alerts</li>
+            <li>Task Assignment & Workflow Automation</li>
+            <li>Client Profiles & Communication Logs</li>
+            <li>Advanced Search & Filtering</li>
+            <li>Reporting & Analytics with Win/Loss Statistics</li>
+            <li>E-Signatures & Document Templates</li>
+          </ul>
+          <a href="#" class="btn-primary" style="margin-top: 20px;">Request Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI & Innovation Section -->
+  <section id="ai" class="ai-section">
+    <div class="container">
+      <h2 class="section-title">AI-Powered Legal Innovation</h2>
+      <p class="section-subtitle">We’re not just digitizing law — we’re redefining it with Ethiopian context at the core.</p>
+
+      <div class="ai-grid">
+        <div class="ai-card">
+          <i class="fas fa-sparkles"></i>
+          <h4>Smart Document Drafting</h4>
+          <p>AI generates accurate, legally sound documents in Amharic and English.</p>
+        </div>
+        <div class="ai-card">
+          <i class="fas fa-bell"></i>
+          <h4>Deadline Intelligence</h4>
+          <p>Never miss a court date — AI predicts and reminds of critical deadlines.</p>
+        </div>
+        <div class="ai-card">
+          <i class="fas fa-shield-alt"></i>
+          <h4>Secure Cloud Storage</h4>
+          <p>End-to-end encryption for all sensitive client and case data.</p>
+        </div>
+        <div class="ai-card">
+          <i class="fas fa-chart-line"></i>
+          <h4>Performance Analytics</h4>
+          <p>Track case outcomes, team productivity, and success rates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2 class="section-title">Trusted by Ethiopian Legal Leaders</h2>
+
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p class="quote">“LegalMart has cut our case preparation time by 60%. The AI drafting tool is a game-changer.”</p>
+          <div class="client">Alemayehu T.</div>
+          <div class="role">Senior Partner, Addis Legal Group</div>
+        </div>
+        <div class="testimonial">
+          <p class="quote">“The virtual court integration saved us during the pandemic. Now it’s our default workflow.”</p>
+          <div class="client">Selamawit D.</div>
+          <div class="role">Corporate Counsel, Blue Nile Inc.</div>
+        </div>
+        <div class="testimonial">
+          <p class="quote">“Finally, a legal tech platform built for Ethiopia — with local laws, languages, and needs in mind.”</p>
+          <div class="client">Daniel M.</div>
+          <div class="role">Public Defender, Federal Court</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Transform Your Legal Practice?</h2>
+      <p>Join hundreds of Ethiopian law firms and legal departments already using LegalMart to work faster, smarter, and more securely.</p>
+      <a href="#" class="btn-primary">Get Started Today</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>LegalMart Ethiopia LLP</h4>
+          <p>Empowering Ethiopian legal professionals with AI-driven tools, secure case management, and virtual legal services.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#">Case Management</a></li>
+            <li><a href="#">Tele-Law Platform</a></li>
+            <li><a href="#">AI Document Generator</a></li>
+            <li><a href="#">Virtual Court Access</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Training</a></li>
+            <li><a href="#">API Docs</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 LegalMart Ethiopia LLP. All rights reserved. Made in Ethiopia with ❤️
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
